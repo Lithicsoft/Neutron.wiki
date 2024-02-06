@@ -1,2 +1,1 @@
-Welcome to the MonoSearch wiki!
-You can find some user manuals or developer guides here.
+Welcome to MonoSearch's Wiki! Here, you'll discover a wealth of resources including user manuals and developer guides designed to enhance your understanding and optimize your experience with MonoSearch. Explore freely and leverage these valuable insights to maximize your productivity and efficiency.
