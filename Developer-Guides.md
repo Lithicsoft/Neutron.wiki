@@ -15,7 +15,7 @@ MonoSearch relies on several dependent packages for its functionality. These inc
 **Installation:**
 You can install the required packages by running the following command in your terminal:
 ```bash
-python -m pip install -r requirements.list
+python -m pip install -r requirements.txt
 ```
 
 **Google Safe Browsing API:**
