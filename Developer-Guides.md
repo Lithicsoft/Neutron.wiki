@@ -1,0 +1,21 @@
+**Instructions for Developing MonoSearch:**
+
+**System Requirements:**
+To develop MonoSearch, you need an environment running Linux or Windows. New environments will be added and tested in the future to enhance compatibility.
+
+**Software Requirements:**
+Ensure you have Python 3.12.1 or a higher version installed to ensure smooth operation.
+
+**Dependent Packages:**
+MonoSearch relies on several dependent packages for its functionality. These include:
+- `streamlit`
+- `requests`
+- `bs4`
+
+**Installation:**
+You can install the required packages by running the following command in your terminal:
+```bash
+python -m pip install -r requirements.list
+```
+
+By following these instructions, you'll have the necessary environment set up to develop MonoSearch effectively. Feel free to reach out for any further assistance or clarification.
