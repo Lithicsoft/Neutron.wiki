@@ -3,7 +3,7 @@
 Once you have followed the steps outlined in the Developer Guides, you can easily run MonoSearch on your computer using the following command:
 
 ```bash
-python -m main.py
+python -m streamlit run main.py
 ```
 
 Alternatively, for Linux environments, you can execute the script `run.sh`, while for Windows environments, you can use `run.bat`.
