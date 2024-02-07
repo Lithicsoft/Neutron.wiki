@@ -8,6 +8,7 @@ Ensure you have Python 3.12.1 or a higher version installed to ensure smooth ope
 
 **Dependent Packages:**
 MonoSearch relies on several dependent packages for its functionality. These include:
+- `validate_email_address`
 - `streamlit`
 - `requests`
 - `bs4`
