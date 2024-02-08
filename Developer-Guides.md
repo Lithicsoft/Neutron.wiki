@@ -1,7 +1,7 @@
 **Instructions for Developing MonoSearch:**
 
 **System Requirements:**
-To develop MonoSearch, you need an environment running Linux or Windows. New environments will be added and tested in the future to enhance compatibility.
+To develop MonoSearch, you need an environment running Windows. New environments will be added and tested in the future to enhance compatibility.
 
 **Software Requirements:**
 Ensure you have Python 3.12.1 or a higher version installed to ensure smooth operation.
