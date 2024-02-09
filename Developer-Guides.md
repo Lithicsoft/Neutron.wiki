@@ -1,7 +1,7 @@
-**Instructions for Developing MonoSearch:**
+**Instructions for Developing Neutron:**
 
 **System Requirements:**
-To develop MonoSearch, you need an environment running Windows. New environments will be added and tested in the future to enhance compatibility.
+To develop Neutron, you need an environment running Windows. New environments will be added and tested in the future to enhance compatibility.
 
 **Software Requirements:**
 Ensure you have Python 3.12.1 or a higher version installed to ensure smooth operation.
@@ -23,4 +23,4 @@ To access the Google Safe Browsing API, begin by following the guidelines outlin
 https://developers.google.com/safe-browsing/v4/get-started.
 This will guide you through obtaining the necessary API key. Once you have obtained the key, proceed to `manager/insert.py` and `manager/edit.py` then replace the placeholder with your Google API key.
 
-By following these instructions, you'll have the necessary environment set up to develop MonoSearch effectively. Feel free to reach out for any further assistance or clarification.
+By following these instructions, you'll have the necessary environment set up to develop Neutron effectively. Feel free to reach out for any further assistance or clarification.
