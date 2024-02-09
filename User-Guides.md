@@ -1,6 +1,6 @@
 User Guides:
 
-You have two convenient options to access our platform: you can run MonoSearch directly on your computer or access it through our available servers.
+You have two convenient options to access our platform: you can run Neutron directly on your computer or access it through our available servers.
 
 Below are some of the servers currently available for your access:
 
