@@ -24,4 +24,7 @@ To access the Google Safe Browsing API, begin by following the guidelines outlin
 https://developers.google.com/safe-browsing/v4/get-started.
 This will guide you through obtaining the necessary API key. Once you have obtained the key, proceed to `manager/insert.py` and `manager/edit.py` then replace the placeholder with your Google API key.
 
+**Sendgrid API:**
+You can visit https://sendgrid.com to create an account and get yourself an API_KEY, replacing it as a placeholder in `account/main.py`
+
 By following these instructions, you'll have the necessary environment set up to develop Neutron effectively. Feel free to reach out for any further assistance or clarification.
