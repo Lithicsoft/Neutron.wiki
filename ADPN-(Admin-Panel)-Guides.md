@@ -2,7 +2,7 @@ ADPN is a tool for server administrators to make managing databases, users and s
 
 To use ADPN, you must have an Admin account (Reliability > 3). By default, the available admin accounts are:\
 Username: `Admin`\
-Password: `lithicsoftlithicsoft`
+Password: `lithicsoft`
 
 ADPN has commands to use, including:\
 exit, start, check, sync, sync-fts, log, users-list, users-rel.
