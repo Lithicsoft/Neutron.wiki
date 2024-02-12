@@ -9,6 +9,7 @@ exit, start, check, sync, sync-fts, log, users-list, users-rel.
 
 - `exit`: Exit ADPN
 - `start`: Start the servers needed for MonoSearch.
+- `api-config`: Add the necessary API KEY environment variables to the servers.
 - `atmt`: Start ATMT STRT with keywords.
 - `check`: Lists the data that needs to be censored.
 - `sync`: Synchronize the censored database and the parent database (requirement: no data that needs to be censored).
