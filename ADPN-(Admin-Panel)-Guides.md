@@ -8,6 +8,8 @@ ADPN has commands to use, including:\
 exit, start, check, sync, sync-fts, log, users-list, users-rel.
 
 - `exit`: Exit ADPN
+- `help`: Show all commands.
+- `clear`: Clear the terminal.
 - `start`: Start the servers needed for MonoSearch.
 - `api-config`: Add the necessary API KEY environment variables to the servers.
 - `atmt`: Start ATMT STRT with keywords.
