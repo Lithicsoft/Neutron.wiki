@@ -1,6 +1,6 @@
 ADPN is a tool for server administrators to make managing databases, users and status easier.
 
-To use ADPN, you must have an Admin account (Reliability > 3). By default, the available admin accounts are:\
+To use ADPN, you must have an Admin account (Reliability > 3) and run it with admin rights. By default, the available admin accounts are:\
 Username: `Admin`\
 Password: `lithicsoft`
 
