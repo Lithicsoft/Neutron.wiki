@@ -4,7 +4,7 @@ To use ADPN, you must have an Admin account (Reliability > 3) and run it with ad
 Username: `Admin`\
 Password: `lithicsoft`
 
-ADPN has commands to use, including:\
+ADPN has commands to use, including:
 - `exit`: Exit ADPN
 - `help`: Show all commands.
 - `clear`: Clear the terminal.
