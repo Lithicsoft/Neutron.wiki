@@ -5,8 +5,6 @@ Username: `Admin`\
 Password: `lithicsoft`
 
 ADPN has commands to use, including:\
-exit, start, check, sync, sync-fts, log, users-list, users-rel.
-
 - `exit`: Exit ADPN
 - `help`: Show all commands.
 - `clear`: Clear the terminal.
