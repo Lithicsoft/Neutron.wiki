@@ -8,10 +8,13 @@ Ensure you have Python 3.12.1 or a higher version installed to ensure smooth ope
 
 **Dependent Packages:**
 Neutron relies on several dependent packages for its functionality. These include:
-- `streamlit`: A Python library for creating web applications.
-- `sendgrid`: A cloud-based email service for transactional and marketing emails.
-- `requests`: A Python library for making HTTP requests.
-- `bs4`: Beautiful Soup, a Python library for web scraping.
+- `langdetect`
+- `wikipedia`
+- `streamlit`
+- `sendgrid`
+- `requests`
+- `flask`
+- `bs4`
 
 **Installation:**
 You can install the required packages by running the following command in your terminal:
