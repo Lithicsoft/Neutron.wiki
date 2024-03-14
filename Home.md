@@ -1,4 +1,4 @@
-# <span style="color:red">Warning: This wiki is old and is being updated.</span>
+# <span style="color:red">Warning: This wiki contents is old and is being updated.</span>
 
 Welcome to Neutron's Wiki! Here, you'll discover a wealth of resources including user manuals and developer guides designed to enhance your understanding and optimize your experience with Neutron. Explore freely and leverage these valuable insights to maximize your productivity and efficiency.
 
