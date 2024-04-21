@@ -1,35 +1,43 @@
-**Instructions for Developing Neutron:**
+## Neutron Developer Guide
 
-**System Requirements:**
-To develop Neutron, you need an environment running Windows. New environments will be added and tested in the future to enhance compatibility.
+### System Requirements
 
-**Software Requirements:**
-Ensure you have Python 3.12.1 or a higher version installed to ensure smooth operation.
+Neutron is designed to run on Windows with a highly compatible and stable environment. It is also being tested for compatibility with Linux. Support for additional environments will be added in future updates.
 
-**Dependent Packages:**
-Neutron relies on several dependent packages for its functionality. These include:
-- `langdetect`
-- `wikipedia`
-- `streamlit`
-- `sendgrid`
-- `requests`
-- `flask`
-- `bs4`
+### Software Requirements
 
-**Installation:**
-You can install the required packages by running the following command in your terminal:
+To ensure proper functionality, Neutron requires Python 3, specifically version 3.12.1.
+
+### Dependent Packages
+
+Neutron relies on the following Python packages, which can be installed using `pip`:
+
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-**API Integration:**
-- **Google Safe Browsing API:** \
-To access the Google Safe Browsing API, follow the guidelines outlined at: [Google Safe Browsing API Documentation](https://developers.google.com/safe-browsing/v4/get-started). This will guide you through obtaining the necessary API key.
-  
-- **Sendgrid API:** \
-You can create an account and obtain an API key from [Sendgrid](https://sendgrid.com) to enable email functionality within Neutron.
+- `mysql-connector-python`
+- `google-generativeai`
+- `Flask-Babel`
+- `langdetect`
+- `wikipedia`
+- `waitress`
+- `sendgrid`
+- `markdown`
+- `gunicorn`
+- `requests`
+- `pymysql`
+- `flask`
+- `bs4` (Beautiful Soup)
 
-- **Ngrok API (Options for Hosting):** \
-You can create an account on [Ngrok](https://ngrok.com/) to obtain an API key. Replace the placeholder `API_KEY` in the templated `ngrok.yml` file and copy it to the directory: `%HOMEPATH %\AppData\Local\ngrok`.
+### API Integration
+
+#### Google Safe Browsing API
+
+To integrate the Google Safe Browsing API, please refer to the [Google Safe Browsing API Documentation](https://developers.google.com/safe-browsing/v4/get-started) for guidelines on obtaining the required API key.
+
+#### Sendgrid API
+
+To enable email functionality within Neutron, you'll need to create a Sendgrid account and obtain an API key from [Sendgrid](https://sendgrid.com).
 
 By following these instructions, you'll have the necessary environment set up to develop Neutron effectively. Remember to securely manage your API keys and reach out for further assistance or clarification if needed.
