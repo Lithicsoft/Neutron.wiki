@@ -1,14 +1,37 @@
-**Running Neutron on Your Computer:**
+## Running Neutron
 
-Once you have followed the steps outlined in the Developer Guides, you can easily run Neutron on your computer using the server starter in ADPN:
+Once you've completed the initial setup as outlined in the [Developer Guides](https://github.com/Lithicsoft/Neutron/wiki/Developer-Guides), you can proceed to launch a local server using the following methods:
 
-1. Login into the ADPN
-2. Use the `api-config` command and enter the api you have obtained one by one through following the instructions in Developer Guides
-3. For using ngrok for hosting, in the ngrok.yml file, you must replace the placeholder API_KEY with your ngrok API KEY, then copy this file to where ngrok's config is located, for different environments there is different paths:
- - Windows: `"%HOMEPATH%\AppData\Local\ngrok\ngrok.yml"`
- - Linux: `"~/.config/ngrok/ngrok.yml"`
- - MacOS (Darwin): `"~/Library/Application Support/ngrok/ngrok.yml"`
-4. Type `start` then press [Enter]
-5. Press Enter, if you want to stop, type `n` and then [Enter]
+### Launching the Server
 
-By doing this, you'll initiate Neutron and start exploring its functionalities. If you encounter any issues or require further assistance, don't hesitate to reach out for support.
+#### Method 1: Using `run.py`
+
+Open your terminal or command prompt and navigate to the Neutron directory. Then, execute the following command:
+
+```bash
+python run.py
+```
+
+This command will start the Neutron server locally on your machine.
+
+#### Method 2: Using ADPN (Alternative Development Platform)
+
+**Note:** This method is not recommended for general usage due to potential limitations.
+
+If you prefer to use the ADPN environment to start the server, you can do so with the following command:
+
+```bash
+./adpn
+Username: <Admin Username>
+Password: <Admin Password>
+start
+```
+
+**Important:** Ensure that ADPN is correctly configured and compatible with Neutron before using this method.
+
+### Additional Notes
+
+- Make sure all prerequisites and dependencies mentioned in the [Developer Guides](https://github.com/Lithicsoft/Neutron/wiki/Developer-Guides) are installed and configured before launching the server.
+- For troubleshooting or detailed instructions on specific setup configurations, refer to the Neutron documentation or community resources.
+
+By following these steps, you should be able to successfully run the Neutron server locally for development or testing purposes.
