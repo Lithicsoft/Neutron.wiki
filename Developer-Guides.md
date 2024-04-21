@@ -2,7 +2,7 @@
 
 ### System Requirements
 
-Neutron is designed to run on Windows with a highly compatible and stable environment. It is also being tested for compatibility with Linux. Support for additional environments will be added in future updates.
+Neutron is designed to run on Windows with a highly compatible and stable environment. It has also been tested for compatibility with Linux. Support for additional environments will be added in future updates.
 
 ### Software Requirements
 
