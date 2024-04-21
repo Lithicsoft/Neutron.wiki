@@ -58,7 +58,7 @@ To incorporate a new language translation into Neutron, follow these steps to mo
    LANGUAGES = {
        'en': 'English',
        'vi': 'Vietnamese',
-       '<your language iso code>': '<your language name>'
+       '<your_language_iso_code>': '<your_language_name>'
    }
    ```
    
@@ -69,7 +69,7 @@ To incorporate a new language translation into Neutron, follow these steps to mo
    Further down in `language.py`, update the `prompt_list` by adding an appropriate prompt for the new language. For example:
    
    ```python
-   prompt_list = [' (Please summarize your answer)', ' (Please summarize your answer)', ' (<your translation>)']
+   prompt_list = [' (Please summarize your answer)', ' (Please summarize your answer)', ' (<your_translation>)']
    ```
    
    Replace `<your translation>` with a suitable translation prompt in your new language.
