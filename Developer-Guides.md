@@ -18,6 +18,7 @@ python -m pip install -r requirements.txt
 
 - `mysql-connector-python`
 - `google-generativeai`
+- `python-dotenv`
 - `Flask-Babel`
 - `langdetect`
 - `wikipedia`
