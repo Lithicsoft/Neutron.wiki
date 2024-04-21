@@ -21,7 +21,7 @@ ADPN supports several essential commands for system management and user control:
 - **exit**: Terminate ADPN.
 - **help**: Display available commands.
 - **clear**: Clear the terminal screen.
-- **api-config**: Set up necessary API KEY environment variables for servers.
+- **config**: Set up necessary API KEY environment variables for servers and prepair the database.
 - **check**: Display data requiring censorship.
 - **sync**: Synchronize censored database with the main database (requires no data needing censorship).
 - **log**: View server logs.
