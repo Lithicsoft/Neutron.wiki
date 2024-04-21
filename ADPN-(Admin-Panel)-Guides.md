@@ -7,7 +7,7 @@ ADPN is a versatile administration panel designed for executing commands related
 Accessing the admin version of ADPN requires specific criteria:
 
 - User account must possess a reliability rating > 3.
-- The user must run ADPN with administrative privileges.
+- The user should run ADPN with administrative privileges.
 
 For first-time server setup, users may need to:
 
