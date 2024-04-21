@@ -21,7 +21,6 @@ ADPN supports several essential commands for system management and user control:
 - **exit**: Terminate ADPN.
 - **help**: Display available commands.
 - **clear**: Clear the terminal screen.
-- **start**: Launch required servers for MonoSearch.
 - **api-config**: Set up necessary API KEY environment variables for servers.
 - **check**: Display data requiring censorship.
 - **sync**: Synchronize censored database with the main database (requires no data needing censorship).
