@@ -4,8 +4,6 @@ Once you've completed the initial setup as outlined in the [Developer Guides](ht
 
 ### Launching the Server
 
-#### Method 1: Using `run.py`
-
 Open your terminal or command prompt and navigate to the Neutron directory. Then, execute the following command:
 
 ```bash
@@ -13,16 +11,6 @@ python run.py
 ```
 
 This command will start the Neutron server locally on your machine.
-
-#### Method 2: Using ADPN (Alternative Development Platform)
-
-**Note:** This method is not recommended for general usage due to potential limitations.
-
-If you prefer to use the ADPN environment to start the server, you can do so with the following ADPN command:
-
-```bash
-start
-```
 
 **Important:** Ensure that ADPN is correctly configured and compatible with Neutron before using this method.
 
