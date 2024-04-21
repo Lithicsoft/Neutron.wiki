@@ -44,7 +44,7 @@ pybabel compile -d translations
 
 ### 6. Add your translation to the application
 
-To incorporate a new language translation into your app, follow these steps to modify the source code:
+To incorporate a new language translation into Neutron, follow these steps to modify the source code:
 
 1. **Update `app/language.py`**:
    
