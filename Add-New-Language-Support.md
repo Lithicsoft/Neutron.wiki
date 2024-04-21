@@ -62,7 +62,7 @@ To incorporate a new language translation into Neutron, follow these steps to mo
    }
    ```
    
-   Replace `<your language iso code>` with the ISO code (e.g., 'fr' for French) and `<your language name>` with the corresponding language name (e.g., 'French').
+   Replace `<your_language_iso_code>` with the ISO code (e.g., 'fr' for French) and `<your_language_name>` with the corresponding language name (e.g., 'French').
 
 3. **Update the `prompt_list`**:
 
@@ -72,7 +72,7 @@ To incorporate a new language translation into Neutron, follow these steps to mo
    prompt_list = [' (Please summarize your answer)', ' (Please summarize your answer)', ' (<your_translation>)']
    ```
    
-   Replace `<your translation>` with a suitable translation prompt in your new language.
+   Replace `<your_translation>` with a suitable translation prompt in your new language.
 
 
 ### 7. Update Translations
@@ -80,10 +80,10 @@ To incorporate a new language translation into Neutron, follow these steps to mo
 If you make changes to your translations or if the English source messages are updated, use the following command to update your translations:
 
 ```bash
-pybabel update -i messages.pot -d translations
+pybabel update -i <your_translation_file> -d translations
 ```
 
-Ensure to replace `messages.pot` with the updated source file if it has changed.
+Ensure to replace `<your_translation_file>` with the updated source file if it has changed.
 
 ### 8. Add Your Language
 
