@@ -53,4 +53,4 @@ To configure Neutron's APIs/MySQL, follow these steps:
 
 2. Use the `config` command inside ADPN to configure the required information for Neutron.
 
-By following these instructions, you'll have the necessary environment set up to develop Neutron effectively. Remember to securely manage your API keys and reach out for further assistance or clarification if needed.
+By following these instructions, you'll have the necessary environment set up to develop Neutron effectively. Remember to securely manage your information and reach out for further assistance or clarification if needed.
