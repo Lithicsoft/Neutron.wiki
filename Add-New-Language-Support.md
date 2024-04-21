@@ -42,7 +42,40 @@ Once you've initialized the translation, compile the translated messages into a 
 pybabel compile -d translations
 ```
 
-### 6. Update Translations
+### 6. Add your translation to the application
+
+To incorporate a new language translation into your app, follow these steps to modify the source code:
+
+1. **Update `app/language.py`**:
+   
+   Open the `language.py` file in your application's codebase.
+
+2. **Modify the `LANGUAGES` Dictionary**:
+   
+   Locate the `LANGUAGES` dictionary within `language.py` and append the following entry:
+   
+   ```python
+   LANGUAGES = {
+       'en': 'English',
+       'vi': 'Vietnamese',
+       '<your language iso code>': '<your language name>'
+   }
+   ```
+   
+   Replace `<your language iso code>` with the ISO code (e.g., 'fr' for French) and `<your language name>` with the corresponding language name (e.g., 'French').
+
+3. **Update the `prompt_list`**:
+
+   Further down in `language.py`, update the `prompt_list` by adding an appropriate prompt for the new language. For example:
+   
+   ```python
+   prompt_list = [' (Please summarize your answer)', ' (Please summarize your answer)', ' (<your translation>)']
+   ```
+   
+   Replace `<your translation>` with a suitable translation prompt in your new language.
+
+
+### 7. Update Translations
 
 If you make changes to your translations or if the English source messages are updated, use the following command to update your translations:
 
@@ -52,6 +85,6 @@ pybabel update -i messages.pot -d translations
 
 Ensure to replace `messages.pot` with the updated source file if it has changed.
 
-### 7. Add Your Language
+### 8. Add Your Language
 
 To share your translation with the Neutron community, consider submitting your translated file to the project maintainers.
