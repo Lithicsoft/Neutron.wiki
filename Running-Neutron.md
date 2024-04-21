@@ -18,12 +18,9 @@ This command will start the Neutron server locally on your machine.
 
 **Note:** This method is not recommended for general usage due to potential limitations.
 
-If you prefer to use the ADPN environment to start the server, you can do so with the following command:
+If you prefer to use the ADPN environment to start the server, you can do so with the following ADPN command:
 
 ```bash
-./adpn
-Username: <Admin Username>
-Password: <Admin Password>
 start
 ```
 
