@@ -47,10 +47,10 @@ Neutron also supports integration with the Google Gemini API. Refer to the Googl
 
 ### Config
 
-To configure Neutron's APIs, follow these steps:
+To configure Neutron's APIs/MySQL, follow these steps:
 
 1. Access ADPN (Admin Panel) by following the instructions in the [ADPN (Admin Panel) Guides](https://github.com/Lithicsoft/Neutron/wiki/ADPN-(Admin-Panel)-Guides).
 
-2. Use the `config` command inside ADPN to configure the required APIs for Neutron.
+2. Use the `config` command inside ADPN to configure the required information for Neutron.
 
 By following these instructions, you'll have the necessary environment set up to develop Neutron effectively. Remember to securely manage your API keys and reach out for further assistance or clarification if needed.
