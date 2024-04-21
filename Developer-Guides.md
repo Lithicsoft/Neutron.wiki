@@ -6,7 +6,7 @@ Neutron is designed to run on Windows with a highly compatible and stable enviro
 
 ### Software Requirements
 
-To ensure proper functionality, Neutron requires Python 3, specifically version 3.12.1.
+To ensure proper functionality, Neutron requires Python 3.12.1.
 
 ### Dependent Packages
 
@@ -34,10 +34,22 @@ python -m pip install -r requirements.txt
 
 #### Google Safe Browsing API
 
-To integrate the Google Safe Browsing API, please refer to the [Google Safe Browsing API Documentation](https://developers.google.com/safe-browsing/v4/get-started) for guidelines on obtaining the required API key.
+Neutron utilizes the Google Safe Browsing API for enhancing security features. Please refer to the [Google Safe Browsing API Documentation](https://developers.google.com/safe-browsing/v4/get-started) for guidelines on obtaining the required API key.
 
 #### Sendgrid API
 
-To enable email functionality within Neutron, you'll need to create a Sendgrid account and obtain an API key from [Sendgrid](https://sendgrid.com).
+For enabling email functionality within Neutron, you'll need to create a Sendgrid account and obtain an API key from [Sendgrid](https://sendgrid.com).
+
+#### Google Gemini API
+
+Neutron also supports integration with the Google Gemini API. Refer to the Google Gemini documentation for guidance on obtaining and using the necessary API key and integrating it into your Neutron setup.
+
+### API Config
+
+To configure Neutron's APIs, follow these steps:
+
+1. Access ADPN (Admin Panel) by following the instructions in the [ADPN (Admin Panel) Guides](https://github.com/Lithicsoft/Neutron/wiki/ADPN-(Admin-Panel)-Guides).
+
+2. Use the `api-config` command inside ADPN to configure the required APIs for Neutron.
 
 By following these instructions, you'll have the necessary environment set up to develop Neutron effectively. Remember to securely manage your API keys and reach out for further assistance or clarification if needed.
