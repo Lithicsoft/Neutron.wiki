@@ -6,13 +6,13 @@ ADPN is a versatile administration panel designed for executing commands related
 
 Accessing the admin version of ADPN requires specific criteria:
 
-- User account must possess a authentication > 0.
+- User account must possess a authentication rating > 0.
 - (Optional) The user should run ADPN with administrative privileges.
 
 For first-time server setup, users may need to:
 
 1. **Start the Server**: Initiate the server environment.
-2. **Create an Account**: Manually create an account with a reliability rating of 4 using tools like MySQL Workbench, DBeaver, or MySQL Command Line.
+2. **Create an Account**: Manually create an account with a authentication rating of 1 using tools like MySQL Workbench, DBeaver, or MySQL Command Line.
 
 ### Key Commands
 
