@@ -22,8 +22,6 @@ ADPN supports several essential commands for system management and user control:
 - **help**: Display available commands.
 - **clear**: Clear the terminal screen.
 - **config**: Set up necessary API KEY environment variables for servers, setup for MySQL and prepair the database.
-- **check**: Display data requiring censorship.
-- **sync**: Synchronize censored database with the main database (requires no data needing censorship).
 - **log**: View server logs.
 - **users-list**: Retrieve a list of users.
 - **users-rel**: Modify user reliability using their user ID.
