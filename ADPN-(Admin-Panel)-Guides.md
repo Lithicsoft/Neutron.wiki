@@ -6,7 +6,7 @@ ADPN is a versatile administration panel designed for executing commands related
 
 Accessing the admin version of ADPN requires specific criteria:
 
-- User account must possess a reliability rating > 3.
+- User account must possess a authentication > 0.
 - (Optional) The user should run ADPN with administrative privileges.
 
 For first-time server setup, users may need to:
@@ -24,7 +24,7 @@ ADPN supports several essential commands for system management and user control:
 - **config**: Set up necessary API KEY environment variables for servers, setup for MySQL and prepair the database.
 - **log**: View server logs.
 - **users-list**: Retrieve a list of users.
-- **users-rel**: Modify user reliability using their user ID.
+- **users-auth**: Modify user authentication using their user ID.
 
 ### Startup Instructions
 
