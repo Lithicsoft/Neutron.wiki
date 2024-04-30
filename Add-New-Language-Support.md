@@ -64,26 +64,6 @@ To incorporate a new language translation into Neutron, follow these steps to mo
    
    Replace `<your_language_iso_code>` with the ISO code (e.g., 'fr' for French) and `<your_language_name>` with the corresponding language name (e.g., 'French').
 
-3. **Update the `prompt_list`**:
-
-   Further down in `language.py`, update the `prompt_list` by adding an appropriate prompt for the new language. For example:
-   
-   ```python
-   prompt_list = [' (Please summarize your answer)', ' (Please summarize your answer)', ' (<your_translation>)']
-
-   def prompt():
-    if get_locale() == 'en':
-        prompt = prompt_list[0]
-    elif get_locale() == 'vi':
-        prompt = prompt_list[1]
-    elif get_locale() == '<your_language_iso_code>':
-        prompt = prompt_list[<order_of_your_prompt>]
-    return prompt
-   ```
-   
-   Replace `<your_translation>` with a suitable translation prompt in your new language and `<your_language_iso_code>` with the ISO code (e.g., 'fr' for French), <order_of_your_prompt> with order of your prompt in `prompt_list` (start with `0`).
-
-
 ### 7. Update Translations
 
 If you make changes to your translations or if the English source messages are updated, use the following command to update your translations:
