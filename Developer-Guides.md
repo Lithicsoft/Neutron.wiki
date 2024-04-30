@@ -17,7 +17,6 @@ python -m pip install -r requirements.txt
 ```
 
 - `mysql-connector-python`
-- `google-generativeai`
 - `python-dotenv`
 - `Flask-Babel`
 - `langdetect`
@@ -40,10 +39,6 @@ Neutron utilizes the Google Safe Browsing API for enhancing security features. P
 #### Sendgrid API
 
 For enabling email functionality within Neutron, you'll need to create a Sendgrid account and obtain an API key from [Sendgrid](https://sendgrid.com).
-
-#### Google Gemini API
-
-Neutron also supports integration with the Google Gemini API. Refer to the Google Gemini documentation for guidance on obtaining and using the necessary API key and integrating it into your Neutron setup.
 
 ### Config
 
