@@ -31,7 +31,7 @@ pybabel init -i <your_translation_file> -d translations -l <your_language_iso_co
 For example:
 
 ```bash
-pybabel init -i messages_fr.po -d translations -l fr
+pybabel init -i messages_fr.pot -d translations -l fr
 ```
 
 ### 5. Compile Translations
