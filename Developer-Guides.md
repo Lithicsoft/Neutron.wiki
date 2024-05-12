@@ -40,6 +40,10 @@ Neutron utilizes the Google Safe Browsing API for enhancing security features. P
 
 For enabling email functionality within Neutron, you'll need to create a Sendgrid account and obtain an API key from [Sendgrid](https://sendgrid.com).
 
+#### reCAPTCHA API
+
+For reCAPTCHA to work you need to have the necessary keys, you can get it [here](https://www.google.com/recaptcha).
+
 ### Config
 
 To configure Neutron's APIs/MySQL, follow these steps:
