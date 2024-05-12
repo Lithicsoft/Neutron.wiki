@@ -10,6 +10,12 @@ Open your terminal or command prompt and navigate to the Neutron directory. Then
 python run.py
 ```
 
+Or you can run in development mode to debug with the following command:
+
+```bash
+python run.py --dev
+```
+
 This command will start the Neutron server locally on your machine.
 
 **Important:** Ensure that ADPN is correctly configured and compatible with Neutron before using this method.
